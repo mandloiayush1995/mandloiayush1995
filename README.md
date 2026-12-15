@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="Ayush Mandloi — Senior Product Designer, AI-native design workflows: PRD to UX blueprint to hi-fi prototype" src="./assets/banner-light.svg" width="100%">
+</picture>
+
 ### Hi, I'm Ayush — a senior product designer who builds with AI.
 
 10+ years designing enterprise SaaS, B2B platforms and internal tools across healthcare, fintech and telecom.
